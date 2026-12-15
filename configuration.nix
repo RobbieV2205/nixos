@@ -82,7 +82,6 @@
     extraGroups = [ "networkmanager" "wheel" ];
     packages = with pkgs; [
       kdePackages.kate
-    #  thunderbird
     ];
   };
 
@@ -91,6 +90,16 @@
   environment.systemPackages = with pkgs; [
      vim #The Nano editor is also installed by default.
      wget
+     git
+     obsidian
+     spotify
+     discord
+     thunderbird
+     libreoffice
+     brave
+     vmware-workstation
+     vscode
+     intellij-idea
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
