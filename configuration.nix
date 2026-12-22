@@ -27,6 +27,9 @@
   # Enable networking
   networking.networkmanager.enable = true;
 
+  # Enable bluetooth
+  hardware.bluetooth.enable = true;
+
   # Set your time zone.
   time.timeZone = "Europe/Amsterdam";
 
@@ -102,6 +105,9 @@
      vmware-workstation
      vscode
      intellij-idea
+     remmina
+     vlc
+     rPackages.WinsCRT
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
