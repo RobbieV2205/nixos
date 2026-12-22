@@ -106,6 +106,7 @@
      remmina
      vlc
      rPackages.WinsCRT
+     emacsPackages.neofetch
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
